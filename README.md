@@ -1,13 +1,11 @@
 # libwhelk
 
-The stable C ABI library for [Whelk](https://getwhelk.com), and the Apache-2.0
-language bindings over it.
+The signed builds of the stable C ABI library for [Whelk](https://getwhelk.com).
 
-Whelk is the platform for private AI. `libwhelk` exposes a small, stable C ABI
-over Whelk's portable core, for callers that are not Swift or Kotlin. The
-library ships as a signed binary and the committed C header beside it. The core
-it wraps stays closed: a reader of the bindings cannot build Whelk, only call a
-signed library.
+The source is in [getwhelk/whelk](https://github.com/getwhelk/whelk), under
+[`libwhelk/`](https://github.com/getwhelk/whelk/tree/main/libwhelk). The Rust
+shim, `whelk-core` and the Python, JavaScript and Node bindings are Apache-2.0.
+Open issues and pull requests in `getwhelk/whelk`, not here.
 
 ## What ships here
 
@@ -16,7 +14,6 @@ signed library.
   Linux library is an x86_64 shared and static library. Each release lists the
   SHA-256 of every file.
 - **The Apache-2.0 bindings** (Python, JavaScript, Node) as their own package
-  release. Those are the thin glue over the C ABI; they hold no proprietary
-  logic.
+  release.
 
 See the [latest release](https://github.com/getwhelk/libwhelk/releases/latest).
